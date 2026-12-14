@@ -3,7 +3,7 @@
 
 package:
   name: r-clues
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 211df4892e53acd027d474defc6733aeb3ea36d6a02fe776c646cabeefa46adf
 
 build:
-  number: 6
+  number: 7
   rpaths:
     - lib/R/lib/
     - lib/
